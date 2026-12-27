@@ -48,8 +48,7 @@ cacheSolve <- function(x, ...) {
         }
         ## Getting the matrix from the object
         data <- x$get()
-        ## Calculating the inverse using matrix multiplication
-        m <- solve(data) %*% data
+        m <- solve(data)
         ## Setting the inverse to the object
         x$setInverse(m)
         ## Returning the matrix
