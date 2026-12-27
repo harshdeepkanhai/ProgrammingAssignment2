@@ -19,7 +19,7 @@ makeCacheMatrix <- function(x = matrix()) {
  }
  ## Method to set the inverse of the matrix
  setInverse <- function(inverse) {
-   i <<- inverse
+   m <<- inverse
  }
  ## Method to get the inverse of the matrix
  getInverse <- function() {
